@@ -9,6 +9,8 @@ pr-run-mode = "plan"
 cargo-dist-version = "0.32.0"
 # CI backends to support
 ci = "github"
+# The release workflow is maintained by hand to gate publication on SBOMs.
+allow-dirty = ["ci"]
 # Use a draft release and tag from Release Please, then dispatch this workflow
 # explicitly because GITHUB_TOKEN-created tags do not start tag-push workflows.
 dispatch-releases = true

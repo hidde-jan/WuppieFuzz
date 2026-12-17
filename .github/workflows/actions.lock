@@ -7,14 +7,12 @@ workflows:
         - 'amannn/action-semantic-pull-request@v6.1.4'
     '.github/workflows/release-please.yml':
         - 'googleapis/release-please-action@v4.4.1'
-    '.github/workflows/release-sbom.yml':
-        - 'actions/attest@v4.2.2'
-        - 'anchore/sbom-action@v0.24.0'
     '.github/workflows/release.yml':
-        - 'actions/attest@v4'
+        - 'actions/attest@v4.2.2'
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333'
         - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+        - 'anchore/sbom-action@v0.24.0'
     '.github/workflows/rust.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
@@ -28,11 +26,6 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'zizmorcore/zizmor-action@v0.9.2'
 dependencies:
-    'actions/attest@v4':
-        ref: 'v4'
-        commit: 'sha1-1e69f48acb82d1966a394da916b4c1698aa569d6'
-        owner_id: 44036562
-        repo_id: 760701061
     'actions/attest@v4.2.2':
         ref: 'v4.2.2'
         commit: 'sha1-1e69f48acb82d1966a394da916b4c1698aa569d6'
